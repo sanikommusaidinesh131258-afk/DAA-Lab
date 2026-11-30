@@ -54,7 +54,18 @@ Summary:The code implements Breadth-First Search (BFS) using a queue to traverse
 Conclusion: Both algorithms successfully traverse all reachable nodes in an undirected graph without infinite loops, where BFS (['A', 'B', 'C', 'D', 'E']) is ideal for level-order exploration and finding shortest paths, while DFS (['A', 'B', 'D', 'E', 'C']) efficiently explores deep structural paths.
 
 Practical 9:
-Summary:
-The code implements Prim's Algorithm using an adjacency matrix to find the Minimum Spanning Tree (MST) of a weighted, connected, undirected graph with 4 vertices (`A`, `B`, `C`, `D`).
+Summary: The code implements Prim's Algorithm using an adjacency matrix to find the Minimum Spanning Tree (MST) of a weighted, connected, undirected graph with 4 vertices (`A`, `B`, `C`, `D`).
 
 Conclusion:The algorithm successfully connects all vertices with the minimum total edge weight of 9 greedily selecting the lowest-weight edge to grow the MST without creating cycles.
+
+PRACTICAL-10: SUMMARY:Kruskal’s algorithm finds the Minimum Spanning Tree by selecting edges in increasing order of their weights while avoiding cycles.
+
+CONCLUSION:It provides an efficient way to connect all vertices with minimum total cost and is commonly used in graph-based optimization problems.
+
+PRACTICAL-11: SUMMARY:The Floyd–Warshall algorithm is used to find the shortest paths between all pairs of vertices in a weighted graph.
+
+CONCLUSION:The algorithm helps determine the minimum distance between every pair of vertices in a graph.
+
+PRACTICAL-12: SUMMARY:The Travelling Salesman Problem finds the shortest possible route that visits every city exactly once and returns to the starting city.
+
+CONCLUSION:The program helps determine the minimum travel cost and the best route to visit all cities efficiently.
